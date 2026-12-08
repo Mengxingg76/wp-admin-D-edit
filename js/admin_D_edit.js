@@ -42,10 +42,16 @@
             document.body.classList.add('admin_D_edit-open');
 
             window.requestAnimationFrame(() => {
-                if (window.acf && window.jQuery && !modal.dataset.acfReady) {
-                    window.acf.doAction('append', window.jQuery(modal));
+                if (!window.acf || !window.jQuery) {
+                    return;
+                }
+                const $modal = window.jQuery(modal);
+                if (!modal.dataset.acfReady) {
+                    window.acf.doAction('append', $modal);
                     modal.dataset.acfReady = '1';
                 }
+                // 关联字段在 hidden 弹窗里等不到 onceInView，打开后再触发一次加载。
+                $modal.find('.acf-field-relationship:visible').trigger('mouseover');
             });
         };
 

@@ -82,6 +82,15 @@ body.admin_D_edit-open .uploader-window {
     z-index: 1000300;
 }
 
+/* Select2 下拉挂在 body 上，ACF 默认 z-index 900000，低于弹窗，选项点不到。高于本弹窗、低于媒体库。 */
+body.admin_D_edit-open .select2-container--open {
+    z-index: 1000050;
+}
+
+body.admin_D_edit-open .select2-dropdown {
+    z-index: 1000050;
+}
+
 .admin_D_edit__dialog {
     display: flex;
     flex-direction: column;
