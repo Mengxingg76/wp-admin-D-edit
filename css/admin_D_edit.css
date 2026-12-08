@@ -1,0 +1,487 @@
+button.admin_D_edit {
+    position: absolute !important;
+    top: 12px;
+    right: 12px;
+    z-index: 100000 !important;
+    display: inline-flex !important;
+    align-items: center;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 7px 15px !important;
+    overflow: visible !important;
+    clip: auto !important;
+    border: 0 !important;
+    border-radius: 12px !important;
+    background: #7799CC !important;
+    color: #fff !important;
+    box-shadow: none;
+    font-family: inherit;
+    font-size: 16px !important;
+    font-weight: 700;
+    line-height: 1.2 !important;
+    text-align: center;
+    text-decoration: none;
+    text-transform: none;
+    letter-spacing: 0;
+    white-space: nowrap;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    appearance: none;
+}
+
+button.admin_D_edit:hover {
+    background: #6886B3 !important;
+    color: #fff !important;
+}
+
+button.admin_D_edit.position_left {
+    right: auto;
+    left: 12px;
+}
+
+button.admin_D_edit.position_center {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+body.admin_D_edit-open {
+    overflow: hidden;
+}
+
+.admin_D_edit__modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000000;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.admin_D_edit__modal.is-open,
+.admin_D_edit__modal.is-open[hidden] {
+    display: flex !important;
+}
+
+body.admin_D_edit-open .media-modal-backdrop {
+    z-index: 1000100;
+}
+
+body.admin_D_edit-open .media-modal {
+    z-index: 1000200;
+}
+
+body.admin_D_edit-open .uploader-window {
+    z-index: 1000300;
+}
+
+.admin_D_edit__dialog {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    width: min(1120px, 100%);
+    max-height: 86vh;
+    background: #fff;
+    color: #222;
+    border-radius: 12px;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+}
+
+.admin_D_edit__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e6e6e6;
+    background: #fff;
+}
+
+.admin_D_edit__title {
+    margin: 0;
+    color: #222;
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+button.admin_D_edit__close {
+    flex: 0 0 auto;
+    width: 36px;
+    height: 36px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #222;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+button.admin_D_edit__close:hover {
+    background: #f2f2f2;
+    color: #222;
+}
+
+.admin_D_edit__body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+    box-sizing: border-box;
+    padding: 20px 24px 0;
+    background: #f7f8fa;
+    color: #222;
+    overflow: hidden;
+}
+
+.admin_D_edit__modal .acf-form-submit {
+    position: static;
+    flex: 0 0 auto;
+    z-index: 2;
+    margin: 0 -24px 0;
+    padding: 12px 24px;
+    text-align: right;
+}
+
+.admin_D_edit__modal .acf-form-submit input {
+    display: inline-block;
+    margin: 0;
+    padding: 10px 15px;
+    border: 0;
+    border-radius: 10px;
+    background: #7799CC;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+.admin_D_edit__modal .acf-form {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+.admin_D_edit__modal form.acf-form > .acf-fields {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    padding-bottom: 8px;
+}
+
+.admin_D_edit__modal .acf-fields,
+.admin_D_edit__modal .acf-fields.-border,
+.admin_D_edit__modal .acf-fields.-top {
+    border: 0;
+    background: transparent;
+}
+
+.admin_D_edit__modal .acf-fields > .acf-field {
+    box-sizing: border-box;
+    margin: 0 0 12px;
+    padding: 16px;
+    border: 1px solid #e6e8ee;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.admin_D_edit__modal .acf-field-group > .acf-input > .acf-fields > .acf-field {
+    margin-bottom: 18px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+}
+
+.admin_D_edit__modal .acf-label {
+    margin: 0 0 8px;
+    padding: 0;
+}
+
+.admin_D_edit__modal .acf-label label {
+    display: block;
+    margin: 0;
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.admin_D_edit__modal .acf-label .description,
+.admin_D_edit__modal .acf-input .description {
+    margin: 4px 0 0;
+    color: #667085;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.admin_D_edit__modal .acf-input input[type="text"],
+.admin_D_edit__modal .acf-input input[type="url"],
+.admin_D_edit__modal .acf-input input[type="email"],
+.admin_D_edit__modal .acf-input input[type="number"],
+.admin_D_edit__modal .acf-input input[type="password"],
+.admin_D_edit__modal .acf-input textarea,
+.admin_D_edit__modal .acf-input select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    min-height: 42px;
+    margin: 0;
+    padding: 8px 12px;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    background: #fff;
+    color: #222;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.admin_D_edit__modal .acf-input textarea {
+    min-height: 96px;
+    resize: vertical;
+}
+
+.admin_D_edit__modal .acf-gallery {
+    height: auto !important;
+    min-height: 0;
+    border: 1px solid #e6e8ee;
+    border-radius: 10px;
+    background: #fafafa;
+    overflow: hidden;
+}
+
+.admin_D_edit__modal .acf-gallery-main,
+.admin_D_edit__modal .acf-gallery-attachments {
+    position: relative !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+.admin_D_edit__modal .acf-gallery-attachments {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 12px;
+}
+
+.admin_D_edit__modal .acf-gallery-attachment {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    float: none !important;
+    width: 120px !important;
+    height: 120px !important;
+    margin: 0 !important;
+    overflow: hidden;
+}
+
+.admin_D_edit__modal .acf-gallery-attachment .margin,
+.admin_D_edit__modal .acf-gallery-attachment img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+}
+
+.admin_D_edit__modal .acf-gallery-main .acf-gallery-toolbar ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0 12px 12px;
+    list-style: none;
+}
+
+.admin_D_edit__modal .acf-gallery-main .acf-gallery-toolbar li {
+    float: none;
+    margin: 0;
+}
+
+.admin_D_edit__modal .acf-gallery-main .acf-gallery-toolbar select {
+    width: auto;
+    min-width: 180px;
+    min-height: 36px;
+}
+
+.admin_D_edit__modal .acf-gallery-side {
+    display: none;
+    box-sizing: border-box;
+    padding: 12px;
+    border-top: 1px solid #e6e8ee;
+}
+
+.admin_D_edit__modal .acf-gallery-side:has(.acf-gallery-side-data > *) {
+    display: block;
+}
+
+.admin_D_edit__modal .acf-gallery-side .acf-gallery-toolbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.admin_D_edit__modal .acf-image-uploader img {
+    max-width: 160px;
+    height: auto;
+}
+
+.admin_D_edit__modal .acf-image-uploader a[data-name="add"] {
+    color: #7799CC;
+    text-decoration: none;
+}
+
+.admin_D_edit__modal .acf-image-uploader a[data-name="add"]:hover {
+    color: #7799CC;
+    text-decoration: underline;
+}
+
+/* Fill modal width for ACF tables, repeaters, and field rows. */
+.admin_D_edit__modal .acf-form,
+.admin_D_edit__modal .acf-fields,
+.admin_D_edit__modal .acf-input,
+.admin_D_edit__modal .acf-input-wrap,
+.admin_D_edit__modal .acf-repeater,
+.admin_D_edit__modal .acf-flexible-content,
+.admin_D_edit__modal .acf-relationship,
+.admin_D_edit__modal .acf-gallery {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.admin_D_edit__modal .acf-repeater,
+.admin_D_edit__modal .acf-flexible-content {
+    overflow-x: auto;
+}
+
+.admin_D_edit__modal .acf-table,
+.admin_D_edit__modal .acf-repeater > table,
+.admin_D_edit__modal table.acf-table {
+    display: table;
+    width: 100%;
+    max-width: 100%;
+    table-layout: auto;
+    border-collapse: collapse;
+    box-sizing: border-box;
+}
+
+.admin_D_edit__modal .acf-table > thead {
+    display: table-header-group;
+}
+
+.admin_D_edit__modal .acf-table > tbody {
+    display: table-row-group;
+}
+
+.admin_D_edit__modal .acf-table > thead > tr,
+.admin_D_edit__modal .acf-table > tbody > tr,
+.admin_D_edit__modal .acf-table tr.acf-row {
+    display: table-row;
+}
+
+.admin_D_edit__modal .acf-table > thead > tr > th,
+.admin_D_edit__modal .acf-table > tbody > tr > td,
+.admin_D_edit__modal .acf-table td,
+.admin_D_edit__modal .acf-table th {
+    display: table-cell;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+
+.admin_D_edit__modal .acf-table td.acf-fields,
+.admin_D_edit__modal .acf-table td.acf-input {
+    width: 100%;
+}
+
+.admin_D_edit__modal .acf-repeater .acf-row-handle,
+.admin_D_edit__modal .acf-table .acf-row-handle {
+    width: 16px;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: top;
+}
+
+.admin_D_edit__modal .acf-input .select2-container {
+    width: 100% !important;
+    max-width: 100%;
+}
+
+@media (max-width: 1024px) {
+    .admin_D_edit__modal {
+        padding: 16px;
+    }
+
+    .admin_D_edit__dialog {
+        max-height: 90vh;
+    }
+}
+
+@media (max-width: 767px) {
+    button.admin_D_edit {
+        top: 8px;
+        right: 8px;
+        padding: 6px 10px !important;
+        font-size: 14px !important;
+    }
+
+    button.admin_D_edit.position_left {
+        left: 8px;
+    }
+
+    .admin_D_edit__modal {
+        padding: 0;
+        align-items: stretch;
+    }
+
+    .admin_D_edit__dialog {
+        width: 100%;
+        max-height: 100%;
+        border-radius: 0;
+    }
+
+    .admin_D_edit__header,
+    .admin_D_edit__body {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .admin_D_edit__modal .acf-form-submit {
+        margin-left: -16px;
+        margin-right: -16px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .admin_D_edit__title {
+        font-size: 16px;
+    }
+
+    .admin_D_edit__modal .acf-gallery-attachment {
+        width: 96px !important;
+        height: 96px !important;
+    }
+}
