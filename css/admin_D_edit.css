@@ -80,6 +80,14 @@ body.admin_D_edit-open .media-modal {
     z-index: 1000200;
 }
 
+body.admin_D_edit-open #wp-link-backdrop {
+    z-index: 1000100 !important;
+}
+
+body.admin_D_edit-open #wp-link-wrap {
+    z-index: 1000200 !important;
+}
+
 body.admin_D_edit-open .uploader-window {
     z-index: 1000300;
 }
