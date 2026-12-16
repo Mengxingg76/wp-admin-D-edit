@@ -204,7 +204,7 @@ function admin_D_edit($config)
     }
 
     $fields_str = $config['name'] !== '' ? $config['name'] : implode('-', (array) $config['fields']);
-    $id = preg_replace('/[^a-zA-Z0-9_-]/', '_', acf_get_valid_post_id($config['post_id']) . '-' . $fields_str);
+    $id = preg_replace('/[^a-zA-Z0-9_-]/', '_', acf_get_valid_post_id($config['post_id']) . '-' . $fields_str) . '-' . substr(md5($fields_str), 0, 8);
 
     $position = 'top:12px;right:12px;left:auto;';
     if ($config['position'] === 'left') {
