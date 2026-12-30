@@ -200,6 +200,7 @@ button.admin_D_edit__close:hover {
 .admin_D_edit__modal form.acf-form > .acf-fields {
     flex: 1 1 auto;
     min-height: 0;
+    overflow-x: hidden;
     overflow-y: auto;
     padding-bottom: 8px;
 }
@@ -394,7 +395,7 @@ button.admin_D_edit__close:hover {
 
 .admin_D_edit__modal .acf-repeater,
 .admin_D_edit__modal .acf-flexible-content {
-    overflow-x: auto;
+    overflow: visible;
 }
 
 .admin_D_edit__modal .acf-table,
@@ -403,7 +404,7 @@ button.admin_D_edit__close:hover {
     display: table;
     width: 100%;
     max-width: 100%;
-    table-layout: auto;
+    table-layout: fixed;
     border-collapse: collapse;
     box-sizing: border-box;
 }
@@ -438,10 +439,15 @@ button.admin_D_edit__close:hover {
 
 .admin_D_edit__modal .acf-repeater .acf-row-handle,
 .admin_D_edit__modal .acf-table .acf-row-handle {
-    width: 16px;
+    width: 28px;
     text-align: center;
     white-space: nowrap;
     vertical-align: top;
+    overflow: visible;
+}
+
+.admin_D_edit__modal .acf-repeater .acf-row-handle .acf-icon {
+    margin: 4px 0 0 0;
 }
 
 .admin_D_edit__modal .acf-input .select2-container {
